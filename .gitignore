@@ -1,0 +1,38 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# # Ignore virtual environment
+# venv/
+
+# # # Ignore model files (they're big!)
+# # models/decision_transformer.py
+# # models/trajectory_model.py
+
+# If you save any trained models
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# # Ignore debug and result folders
+# results_debug*/
+# training_plots/
+
+# # Ignore datasets if generated
+# data_generation/data/
+# data_generation/dataset.py
+
+# Ignore system files (safe)
+.DS_Store
+Thumbs.db
+
+# Ignore VSCode settings (optional)
+.vscode/
+
+*.csv
+*.png
+__pycache__/
+*.pyc
+debugging/
+venv/
